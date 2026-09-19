@@ -1,0 +1,263 @@
+{
+  "complete": true,
+  "new_trajectory_simulations": 0,
+  "inventory_verified": 2107,
+  "input_checks": [
+    {
+      "id": "7QO5",
+      "atoms": 112642,
+      "sha256": "95c070487573da51960f5090654d80c846e8d71b74cce5692c2d1a182bfb5124",
+      "elements": {
+        "N": 19095,
+        "C": 71252,
+        "O": 21888,
+        "S": 407
+      }
+    },
+    {
+      "id": "5GM6",
+      "atoms": 111987,
+      "sha256": "3c3f1f81740c682bd71707482f9b2437575ec15771b50b008724b99986b1b878",
+      "elements": {
+        "N": 19296,
+        "C": 69839,
+        "O": 22052,
+        "S": 440,
+        "P": 360
+      }
+    },
+    {
+      "id": "9OAD",
+      "atoms": 111630,
+      "sha256": "33083a5ec15b22495ea21231cf3f553555172d79dd61dab4dae0b2cfeced5633",
+      "elements": {
+        "N": 18872,
+        "C": 71032,
+        "O": 21166,
+        "S": 250,
+        "P": 310
+      }
+    },
+    {
+      "id": "4V6X",
+      "atoms": 237685,
+      "sha256": "eb72c5ecbe82b28aa7ae0c9bd0ea279e238f63d65b23556afde59ecfca52bf6d",
+      "elements": {
+        "N": 43249,
+        "C": 125468,
+        "O": 61959,
+        "S": 502,
+        "P": 6507
+      }
+    },
+    {
+      "id": "5TGM",
+      "atoms": 402545,
+      "sha256": "0ff529dace390d8cf0d5ac1e094c80015c0c78b099e5410ef19e497874f039bd",
+      "elements": {
+        "P": 10435,
+        "O": 104727,
+        "C": 213038,
+        "N": 73980,
+        "S": 365
+      }
+    }
+  ],
+  "reference_checks": [
+    {
+      "id": "7QO5",
+      "mean": 52552.759458926914,
+      "relative_half95_pct": 0.06038734107563197,
+      "max_tail_pct": 0.011188550074139245,
+      "compute_s": 21.559067300004244,
+      "warmup_s": 2.628244800005632,
+      "preoutput_s": 24.695734599998104
+    },
+    {
+      "id": "5GM6",
+      "mean": 63039.39053753887,
+      "relative_half95_pct": 0.07339092664127767,
+      "max_tail_pct": 0.0031032022811961694,
+      "compute_s": 21.684263199997076,
+      "warmup_s": 2.739590799996222,
+      "preoutput_s": 24.945228699994914
+    },
+    {
+      "id": "9OAD",
+      "mean": 58115.70801060701,
+      "relative_half95_pct": 0.04432730750565644,
+      "max_tail_pct": 0.0020908404075836284,
+      "compute_s": 27.286862399996608,
+      "warmup_s": 2.625481700000819,
+      "preoutput_s": 30.405349900000147
+    },
+    {
+      "id": "4V6X",
+      "mean": 84573.17544796257,
+      "relative_half95_pct": 0.06625197297631201,
+      "max_tail_pct": 0.003038163259384265,
+      "compute_s": 40.39253749999625,
+      "warmup_s": 2.600402700001723,
+      "preoutput_s": 44.0108631999974
+    },
+    {
+      "id": "5TGM",
+      "mean": 129491.11303599407,
+      "relative_half95_pct": 0.05980932624855233,
+      "max_tail_pct": 0.002832120088370666,
+      "compute_s": 52.67013529999531,
+      "warmup_s": 2.6189854000040214,
+      "preoutput_s": 57.00131849999889
+    }
+  ],
+  "protocol_checks": [
+    {
+      "protocol": "ehss_previous_panel_heterogeneity_v1",
+      "jobs": 720,
+      "cells": 72,
+      "start": "2026-09-16T04:56:33+00:00",
+      "end": "2026-09-16T05:42:43+00:00",
+      "timestamp_span_s": 2770.0,
+      "sum_rounded_job_durations_s": 2769.0,
+      "compute_sum_s": 21.533197500029928,
+      "warmup_sum_s": 1902.2897639999646,
+      "preoutput_sum_s": 1961.357928800011
+    },
+    {
+      "protocol": "ehss_large_scalability_candidates_v2",
+      "jobs": 150,
+      "cells": 15,
+      "start": "2026-09-16T07:35:05+00:00",
+      "end": "2026-09-16T10:08:05+00:00",
+      "timestamp_span_s": 9180.0,
+      "sum_rounded_job_durations_s": 740.0,
+      "compute_sum_s": 54.1554396000065,
+      "warmup_sum_s": 387.0434025999857,
+      "preoutput_sum_s": 567.0187631000881
+    },
+    {
+      "protocol": "ehss_large_scalability_candidates_v3_cap4096",
+      "jobs": 150,
+      "cells": 15,
+      "start": "2026-09-16T11:03:11+00:00",
+      "end": "2026-09-16T11:16:29+00:00",
+      "timestamp_span_s": 798.0,
+      "sum_rounded_job_durations_s": 785.0,
+      "compute_sum_s": 55.58643279998796,
+      "warmup_sum_s": 391.1206753999577,
+      "preoutput_sum_s": 593.4716531000449
+    }
+  ],
+  "verified_screen_jobs": 1020,
+  "verified_timing_jobs": 25,
+  "verified_reference_blocks": 160,
+  "all_stated_metrics_and_bootstrap_intervals_reproduced": true,
+  "reference_and_timing_seeds_disjoint_from_screens": true,
+  "cross_screen_seed_overlaps": [
+    {
+      "first": "ehss_previous_panel_heterogeneity_v1",
+      "second": "ehss_large_scalability_candidates_v2",
+      "shared_block_seeds": 450,
+      "scope": "Different molecular input sets; no within-cell repeats or pooled cross-screen RMSE."
+    }
+  ],
+  "large_pass_status_unchanged_with_reference_resampling": true,
+  "timing_summary": [
+    {
+      "id": "7QO5",
+      "atoms": 112642,
+      "wall_s": 4.460710800005472,
+      "compute_s": 0.1965152000047965,
+      "setup_s": 0.12556829999084584,
+      "source_s": 0.013363599995500408,
+      "trace_s": 0.05717960000038147,
+      "readout_s": 0.0007245000015245751,
+      "warmup_s": 2.5994271999952616,
+      "preoutput_s": 3.2905652999907034,
+      "input_validation_other_s": 0.49187529999471735,
+      "startup_output_poll_other_s": 1.153770799995982,
+      "peak_mib": 238.40234375,
+      "json_bytes": 2278474,
+      "compute_share_of_wall_pct": 4.405468294527307,
+      "trace_share_of_wall_pct": 1.2818495204914724
+    },
+    {
+      "id": "5GM6",
+      "atoms": 111987,
+      "wall_s": 4.471483800007263,
+      "compute_s": 0.19221910000487696,
+      "setup_s": 0.1208463000075426,
+      "source_s": 0.0130759999883594,
+      "trace_s": 0.058107200005906634,
+      "readout_s": 0.0007464999944204465,
+      "warmup_s": 2.60587939999823,
+      "preoutput_s": 3.306382599999779,
+      "input_validation_other_s": 0.4841681999969296,
+      "startup_output_poll_other_s": 1.1651012000074843,
+      "peak_mib": 237.7265625,
+      "json_bytes": 2267423,
+      "compute_share_of_wall_pct": 4.298776616490588,
+      "trace_share_of_wall_pct": 1.2995059940910945
+    },
+    {
+      "id": "9OAD",
+      "atoms": 111630,
+      "wall_s": 4.438144700005068,
+      "compute_s": 0.20879119999881368,
+      "setup_s": 0.11752770000020973,
+      "source_s": 0.012948100003995933,
+      "trace_s": 0.07777630000782665,
+      "readout_s": 0.000698099989676848,
+      "warmup_s": 2.590175300007104,
+      "preoutput_s": 3.284289200004423,
+      "input_validation_other_s": 0.4837509999924805,
+      "startup_output_poll_other_s": 1.1513037999975495,
+      "peak_mib": 238.23046875,
+      "json_bytes": 2261714,
+      "compute_share_of_wall_pct": 4.70447031613402,
+      "trace_share_of_wall_pct": 1.7524507483439606
+    },
+    {
+      "id": "4V6X",
+      "atoms": 237685,
+      "wall_s": 5.210365399994771,
+      "compute_s": 0.43151930000749417,
+      "setup_s": 0.28543240000726655,
+      "source_s": 0.02587689999199938,
+      "trace_s": 0.11995629999728408,
+      "readout_s": 0.0007110000005923212,
+      "warmup_s": 2.5816982999967877,
+      "preoutput_s": 4.017603899992537,
+      "input_validation_other_s": 1.0121558999962872,
+      "startup_output_poll_other_s": 1.1927615000022342,
+      "peak_mib": 295.35546875,
+      "json_bytes": 4404977,
+      "compute_share_of_wall_pct": 8.281939305215086,
+      "trace_share_of_wall_pct": 2.3022627164959384
+    },
+    {
+      "id": "5TGM",
+      "atoms": 402545,
+      "wall_s": 6.288667600005283,
+      "compute_s": 0.7449072999879718,
+      "setup_s": 0.5432508999947459,
+      "source_s": 0.04437849999521859,
+      "trace_s": 0.1509088999737287,
+      "readout_s": 0.0007173000049078837,
+      "warmup_s": 2.583436900007655,
+      "preoutput_s": 5.044156699994346,
+      "input_validation_other_s": 1.7042559000110487,
+      "startup_output_poll_other_s": 1.2574337999976706,
+      "peak_mib": 376.0234375,
+      "json_bytes": 7207740,
+      "compute_share_of_wall_pct": 11.845232525683913,
+      "trace_share_of_wall_pct": 2.3996959224494856
+    }
+  ],
+  "limitations": [
+    "No fresh lab-host timing replay; wall clock is checked against stored process manifests and measurement code.",
+    "Raw source mmCIF absent from extension ZIP; converted XYZ hashes/counts verified, original conversion not independently replayed.",
+    "No new five-assembly independent collision-kernel test.",
+    "Input/validation residual and startup/output residual are grouped timer differences, not separately instrumented timings."
+  ]
+}

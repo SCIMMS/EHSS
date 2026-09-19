@@ -1,0 +1,20 @@
+{
+  "original_commit": "69ebb9cc9069fd6dec427220eb5d64c73c633b5d",
+  "id": "1AO6",
+  "seed": 1702001112,
+  "n": 2048,
+  "equal_fields": [
+    "omega",
+    "cap",
+    "cap_attempts",
+    "tail_bound",
+    "tail_relative_pct",
+    "sampled_tail_met",
+    "unresolved",
+    "rays",
+    "bounce_histogram",
+    "weighted_ccs_by_bounce"
+  ],
+  "exact": true,
+  "timing_compared": false
+}

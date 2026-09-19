@@ -1,0 +1,76 @@
+{
+  "protocol_id": "ehss_large_scalability_candidates_v2",
+  "frozen_utc": "2026-09-16T00:00:00Z",
+  "purpose": "Pre-registered feasibility screen for EHSS on five protein/RNA assemblies larger than the prior 58,674-atom pilot.",
+  "scope": {
+    "claim_boundary": "This is a practical scalability experiment. It tests whether selected larger assemblies can meet a fixed accuracy criterion within a measured end-to-end runtime; it does not establish a universal runtime or ray-budget law.",
+    "target_rmse_pct": 2.0,
+    "target_tail_pct": 0.2,
+    "reference_precision_halfwidth_pct_max": 0.10,
+    "coordinates": "angstrom",
+    "hydrogen_policy": "Inputs retain polymer heavy atoms only; HETATM, waters, hydrogen/deuterium, alternate locations other than blank/A, and non-positive occupancy are excluded during mmCIF conversion.",
+    "model": "Static elastic hard-sphere EHSS with VDW radii plus a 1.4 A probe; RCSB biological-assembly coordinates; no relaxation."
+  },
+  "source": {
+    "repository": "https://github.com/SCIMMS/EHSS",
+    "commit": "69ebb9cc9069fd6dec427220eb5d64c73c633b5d",
+    "directory": "source",
+    "entrypoint": "ccs.py",
+    "cli_protocol": {
+      "method": "ehss",
+      "threads": 1,
+      "leaf_size": 4,
+      "max_collisions": 256,
+      "probe_radius": 1.4,
+      "units": "angstrom",
+      "repeats_are_independent_scrambled_sobol": true
+    }
+  },
+  "input_source": {
+    "xyz_dir": "../ehss_large_candidates/inputs"
+  },
+  "selection_rule": {
+    "manifest": "../ehss_large_candidates/input_metadata.json",
+    "min_atoms": 100000,
+    "exclude_ids": [],
+    "eligibility": [
+      "Biological-assembly atom count after the frozen heavy-atom conversion is at least 100,000.",
+      "The assembly is larger than the previous 58,674-atom scalability pilot.",
+      "All five candidates selected before the screen are retained; no outcome-based exclusion is permitted."
+    ]
+  },
+  "budget_policy": {
+    "screen_grid_rays_per_replicate": [2048, 4096, 8192],
+    "replicates_per_job": 3,
+    "independent_jobs_per_cell": 10,
+    "primary_policy": {
+      "name": "flat_4096",
+      "formula": "4096 rays per replicate for every selected assembly."
+    },
+    "pass_rule": "A cell passes when the 95% bootstrap upper bound for RMSE across independent job estimates is <= 2.0% and the maximum sampled cap-tail bound is <= 0.2% of the estimate.",
+    "runtime_rule": "Report end-to-end process elapsed time and scientific compute time separately. A practical-feasibility claim requires the fixed accuracy criterion and a predeclared wall-time limit to be met; no result is removed because it is slow."
+  },
+  "reference": {
+    "json": "../ehss_large_candidates/references.json",
+    "origin": "To be generated after input verification using independent high-budget EHSS runs; reference generation is reported separately from routine estimate timing.",
+    "use": "References are frozen before screen analysis and are not used to select structures or budgets.",
+    "independent_of_screen_seeds": true
+  },
+  "seed_schedule": {
+    "base_seed": 9100000,
+    "structure_stride": 100000,
+    "budget_stride": 10000,
+    "trial_stride": 100,
+    "cli_repeat_stride_expected": 104729,
+    "formula": "base_seed + structure_index*structure_stride + budget_index*budget_stride + trial_index*trial_stride"
+  },
+  "tiers": {
+    "panel_screen": {
+      "structures": "all selected",
+      "rays_per_replicate": [2048, 4096, 8192],
+      "replicates_per_job": 3,
+      "independent_jobs": 10,
+      "analysis_use": "Feasibility and accuracy-versus-budget screen for the five frozen larger assemblies."
+    }
+  }
+}

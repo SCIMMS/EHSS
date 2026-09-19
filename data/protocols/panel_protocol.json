@@ -1,0 +1,61 @@
+{
+  "protocol_id": "ehss_previous_panel_heterogeneity_v1",
+  "frozen_utc": "2026-09-16T00:00:00Z",
+  "purpose": "Descriptive extension testing whether structures in the previous 18-protein benchmark require different ray budgets under one fixed public-CLI protocol.",
+  "claim_boundary": "This experiment tests heterogeneity, not a universal atom-count or shape law. It is separate from both the manuscript timing comparison and the large-structure pilot.",
+  "target_rmse_pct": 2.0,
+  "target_tail_pct": 0.2,
+  "source": {
+    "repository": "https://github.com/SCIMMS/EHSS",
+    "commit": "69ebb9cc9069fd6dec427220eb5d64c73c633b5d",
+    "directory": "source",
+    "entrypoint": "ccs.py",
+    "cli_protocol": {
+      "method": "ehss",
+      "threads": 1,
+      "leaf_size": 4,
+      "max_collisions": 256,
+      "probe_radius": 1.4,
+      "units": "angstrom",
+      "replicates_are_independent_scrambled_sobol": true
+    }
+  },
+  "input_source": {
+    "xyz_dir": "source/data/inputs/evaluation18",
+    "provenance": "source/data/benchmark/input_provenance.json"
+  },
+  "selection_rule": {
+    "manifest": "source/data/benchmark/input_provenance.json",
+    "min_atoms": 0,
+    "exclude_ids": [],
+    "rule": "Include every structure in the previously frozen 18-structure evaluation panel; no structure is removed after seeing these results."
+  },
+  "budget_policy": {
+    "screen_grid_rays_per_replicate": [1024, 2048, 4096, 8192],
+    "replicates_per_job": 3,
+    "independent_jobs_per_cell": 10,
+    "pass_rule": "A cell is descriptively consistent with the 2% target when the bootstrap upper bound for job-level RMSE is <=2.0% and the maximum sampled cap-tail bound is <=0.2%.",
+    "heterogeneity_summary": "Report the structure-specific smallest passing grid budget and the structures that disagree at each fixed budget. Do not fit or promote a universal rule."
+  },
+  "reference": {
+    "json": "source/data/benchmark/reference_summary.json",
+    "field": "summary[*].primary.mean",
+    "use": "Read-only post-run comparison against the frozen 18-panel reference summary."
+  },
+  "seed_schedule": {
+    "base_seed": 8100000,
+    "structure_stride": 100000,
+    "budget_stride": 10000,
+    "trial_stride": 100,
+    "cli_repeat_stride_expected": 104729,
+    "formula": "base_seed + structure_index*structure_stride + budget_index*budget_stride + trial_index*trial_stride"
+  },
+  "tiers": {
+    "panel_screen": {
+      "structures": "all 18 structures from input_provenance.json",
+      "rays_per_replicate": [1024, 2048, 4096, 8192],
+      "replicates_per_job": 3,
+      "independent_jobs": 10
+    }
+  }
+}

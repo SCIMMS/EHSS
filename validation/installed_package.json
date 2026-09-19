@@ -1,0 +1,6 @@
+{
+  "version": "0.2.0",
+  "standalone_wheel_imports": true,
+  "legacy_package_imported": false,
+  "single_sphere_cli_passed": true
+}

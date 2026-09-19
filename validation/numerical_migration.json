@@ -1,0 +1,172 @@
+{
+  "original_commit": "69ebb9cc9069fd6dec427220eb5d64c73c633b5d",
+  "scope": "Same-environment numerical migration checks, not performance measurements",
+  "cases": [
+    {
+      "geometry": "random",
+      "leaf": 1,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "random",
+      "leaf": 4,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "random",
+      "leaf": 9,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "ties",
+      "leaf": 1,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "ties",
+      "leaf": 4,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "ties",
+      "leaf": 9,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "coincident",
+      "leaf": 1,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "coincident",
+      "leaf": 4,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "coincident",
+      "leaf": 9,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "single",
+      "leaf": 1,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "single",
+      "leaf": 4,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "single",
+      "leaf": 9,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "translated",
+      "leaf": 1,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "translated",
+      "leaf": 4,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    },
+    {
+      "geometry": "translated",
+      "leaf": 9,
+      "rays": 256,
+      "caps": [
+        1,
+        4,
+        64
+      ],
+      "state_equality": "exact"
+    }
+  ],
+  "passed": true
+}

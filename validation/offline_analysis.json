@@ -1,0 +1,52 @@
+[
+  {
+    "analysis": "analyze_imos113_stage_c",
+    "exitcode": 0,
+    "elapsed_s": 4.714796400046907
+  },
+  {
+    "analysis": "analyze_ehss_native_ablation",
+    "exitcode": 0,
+    "elapsed_s": 1.2752351999515668
+  },
+  {
+    "analysis": "analyze_ehss_panel_own_holdout",
+    "exitcode": 0,
+    "elapsed_s": 2.7594180000014603
+  },
+  {
+    "analysis": "audit_ehss_panel_references",
+    "exitcode": 0,
+    "elapsed_s": 3.461966300033964
+  },
+  {
+    "analysis": "analyze_imos113_stage_d",
+    "exitcode": 0,
+    "elapsed_s": 6.177358499960974
+  },
+  {
+    "analysis": "analyze_imos113_stage_e",
+    "exitcode": 0,
+    "elapsed_s": 7.015685599995777
+  },
+  {
+    "analysis": "audit_imos113_stage_f_completion",
+    "exitcode": 0,
+    "elapsed_s": 41.327502400032245
+  },
+  {
+    "analysis": "analyze_imos113_stage_g",
+    "exitcode": 0,
+    "elapsed_s": 6.8851793999783695
+  },
+  {
+    "analysis": "analyze_ehss_sampling_convergence",
+    "exitcode": 0,
+    "elapsed_s": 2.641704099951312
+  },
+  {
+    "analysis": "analyze_extensions",
+    "exitcode": 0,
+    "elapsed_s": 42.53430079994723
+  }
+]

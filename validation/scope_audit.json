@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "scope": "EHSS numerical code, data and experimental reproduction only",
+  "python_files": 44,
+  "data_archive_members": 13063,
+  "uncompressed_data_bytes": 1561867093,
+  "source_or_executable_archive_members": 0,
+  "submitted_manuscript_or_figure_files": 0,
+  "legacy_implementation_imports": 0,
+  "historical_metadata": "Raw immutable numerical records retain original source-hash labels, execution paths, and vendor configuration field names. These do not redistribute omitted implementations.",
+  "parent_history": "Independent distribution prepared without historical source archives or parent commits."
+}
