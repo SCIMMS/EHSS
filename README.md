@@ -1,19 +1,26 @@
 # EHSS experimental reproducibility package
 
-Numerical code, input geometries, recorded experimental data, and offline analysis
-for *Efficient CPU Evaluation of Molecular Exact Hard-Sphere Scattering*.
-The calculation combines analytical atom–sphere intersections, a BVH nearest-hit
-search, scrambled Sobol incidence, and a sampled unresolved-contribution bound.
-Molecular coordinates remain fixed during each estimate; incident directions are
-sampled over the sphere. All calculations use the specified elastic/specular
-helium model.
+*Accelerating Exact Hard-Sphere Scattering Calculations for Collision Cross Sections*
+
+A helium atom can strike a molecular surface more than once. In the fixed-ion
+model, its incident direction and impact position determine the entire path.
+The code follows successive reflections to measure how much forward momentum
+the helium atom loses. The calculations compare surfaces with nearly equal
+projected area and test the numerical cost of evaluating the cross section.
+
+**[Download the revised data and Supporting Information](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v6/EHSS_R1_Data_20261218_v6.zip)**
+([release notes](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v6), [checksum](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v6/EHSS_R1_Data_20261218_v6.zip.sha256)).
+The [result index](data/revision/result_index.csv) uses the twelve sections of
+the revised SI. File paths in the index are relative to the extracted data
+folder. The original benchmark remains available at
+[commit f007126b](https://github.com/SCIMMS/EHSS/tree/f007126b7468cdf4632222193e0bc61368143f10).
 
 Authors: Minsu Kim, Minwook Hwang, and Jongcheol Seo, POSTECH.
 Corresponding author: jongcheol.seo@postech.ac.kr.
 
 ## Calculate EHSS from XYZ
 
-Python 3.11–3.13 is supported. From a checkout:
+Python 3.11–3.13 is supported. From a checkout, run the following commands.
 
 ```sh
 python -m pip install -e ".[test]"
@@ -41,18 +48,18 @@ main numerical analyses without launching IMoS or a new scattering campaign.
 See [reproduction instructions](docs/REPRODUCIBILITY.md) for individual analyses,
 new numerical runs, input selection, and exact sampling/collision-cap protocols.
 
-## Evidence retained
+## Original benchmark
 
 | Experiment | Recorded scope |
 | --- | --- |
-| Native controls | Six development structures; exhaustive/BVH search crossed with IID/Sobol sampling |
+| Native controls | Six test structures, two search methods and two ways of sampling incident rays |
 | Primary external comparison | 1CRN and 1LYZ; frozen 1% and 0.5% targets; 20 new estimates per condition |
 | Additional external comparison | 18 structures; 20 new estimates per method/structure at 2%; five paired timing blocks |
 | Fixed-budget screen | All 18 inputs, four ray budgets, ten three-block estimates per cell |
 | Large assemblies | Five inputs with 111,630–402,545 atoms; cap-256 diagnostic and cap-4,096 follow-up; independent reference seeds and 25 process timing trials |
 
-IMoS 1.13 is the only external implementation directly benchmarked. Among the
-15 additional structures for which both methods met the 2% RMSE criterion,
+For the original time comparison with IMoS 1.13, we used the
+15 additional structures for which both methods met the 2% relative root-mean-square error criterion.
 IMoS/our median complete-process time ratios ranged from 2.58 to 14.55, with a
 median of 2.90. Uncertain outcomes remain in the records and are excluded from
 that qualified comparison.
@@ -61,15 +68,38 @@ At 12,288 trajectories per estimate, the five larger assemblies had median
 internal calculation times of 0.192–0.745 s and complete-process times of
 4.44–6.29 s. Internal calculation includes fresh geometry preparation; process
 latency additionally includes startup, warmup, input handling, and output.
-These assemblies were not benchmarked against IMoS. See
-[timing definitions and evidence mapping](docs/EVIDENCE.md).
+These five-run timing tests concern our implementation alone.
+
+## Revised comparisons
+
+The [additional records](data/revision/result_index.csv) include two independent
+comparisons with IMoS for 9OAD, 5GM6 and 7QO5. Each comparison used 20 runs
+per program and assembly. Times cover the entire process from launch to exit.
+
+| Incident rays per calculation, IMoS / this code | Ratio of median total times, IMoS / this code | Both met the 2% criterion |
+| --- | --- | --- |
+| 12,288 / 12,288 | 14.40–15.52 | 9OAD |
+| 24,576 / 12,288 | 26.00–28.62 | All three |
+
+At equal counts the two programs sampled different incident conditions.
+For 5GM6 and 7QO5 the IMoS error intervals crossed 2%. IMoS reached its
+array limit for 4V6X and 5TGM. The checks with EHSSrot on these two assemblies
+measure numerical accuracy only. See the [evidence guide](docs/EVIDENCE.md)
+for the corresponding records.
+
+After extracting the archive, run `python -B verify_release.py verification.json`
+from the extracted folder with Python 3.11–3.13, NumPy and SciPy. This checks
+the file inventory and recomputes the reported comparisons from the recorded
+runs. Additional instructions for numerical replays are in
+`additional/README.md` inside the archive.
 
 ## Repository contents
 
 | Location | Purpose |
 | --- | --- |
 | `src/ehss/`, `ccs.py`, `tests/` | Standalone EHSS calculation, numerical controls, and software checks |
-| `data/inputs/` | Standardized XYZ inputs for the 18-structure panel |
+| `data/inputs/` | Standardized XYZ inputs for the 18 additional structures |
+| `data/revision/` | Revised data index, release address and file digests |
 | `data/benchmark/` | Numerical summaries and run-level comparison data |
 | `data/evidence/` | Data-only archives; no nested source/deployment packages |
 | `data/protocols/`, `data/provenance/` | Locked extension protocols, record hashes, historical provenance |

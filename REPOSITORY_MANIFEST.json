@@ -19,8 +19,8 @@
       "sha256": "207ef7d49f03cccafbc4d002f1c146e5fa98074ed8749847f8e3a89eebbf3d86"
     },
     "README.md": {
-      "bytes": 5209,
-      "sha256": "9bbbe6654b83ba00cdd9aa92bb43d21688acb830195d5f0323fbf854a6b503fc"
+      "bytes": 7087,
+      "sha256": "c1fe4cb2f5fbceb10b000afcb5b65c19831f7755a680eabbc83ad85cfc5bf110"
     },
     "requirements-ccs.txt": {
       "bytes": 48,
@@ -115,8 +115,8 @@
       "sha256": "2e8dd25aed694c69a8832b800d8180eb0306ebba82bdac53ba90460fef18dd68"
     },
     "docs/EVIDENCE.md": {
-      "bytes": 3485,
-      "sha256": "442ccf1035d43feb8a12c7b6c669ec515fffdab7b763b04bea3482c98aa8b4d9"
+      "bytes": 5159,
+      "sha256": "ee904e89ec8c00f9904601c64c5e544e3d6406a36a9acc414527b7515bc2b8b2"
     },
     "docs/REPRODUCIBILITY.md": {
       "bytes": 6664,
@@ -453,6 +453,14 @@
     "data/inputs/evaluation18/2PTC.xyz": {
       "bytes": 47357,
       "sha256": "8dff82f35b71452d3795be0ff5c7471405327a57ab3771f5359931a2f9d5ee44"
+    },
+    "data/revision/result_index.csv": {
+      "bytes": 19654,
+      "sha256": "e2f31b03265ccf812a8dd6f641b4c6f56e8517f6d8f19505149b8bac2a53e403"
+    },
+    "data/revision/release.json": {
+      "bytes": 726,
+      "sha256": "c82a56b20c8157a87182bf4d9d291fbb48c57a891ce1c406d2a52169e6e6538d"
     }
   }
 }

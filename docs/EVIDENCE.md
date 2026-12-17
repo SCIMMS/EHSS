@@ -15,6 +15,27 @@ provide convenient numerical views. The archives retain the raw numerical
 evidence rather than only these summaries. Submitted figure images, captions,
 manuscripts, and document-generation scripts are not part of this repository.
 
+## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v6)
+
+The [result index](../data/revision/result_index.csv) uses paths relative to
+the extracted archive. Its benchmark index pins the original inputs and code
+to [version 0.2.0](https://github.com/SCIMMS/EHSS/tree/f007126b7468cdf4632222193e0bc61368143f10).
+
+| SI | Physical or numerical question | Files inside the archive |
+| --- | --- | --- |
+| S4 | What changes when IMoS removes interior atoms? | `S5/results/` and `S5/README.md` |
+| S5 | How much time is spent starting each process? | `additional/Analysis_records/S05_batch/` |
+| S7 | How much do long paths contribute? | `additional/Analysis_records/S07_reflections/` |
+| S8–S9 | How accurate and fast are the large-assembly calculations? | `additional/Analysis_records/S09_IMoS/`, `records/imos/` and Tables S10–S14 |
+| S9 | What changes when the two implementations use the same incident rays? | `additional/Analysis_records/S09_5TGM/` and Table S15 |
+| S10 | How does smoothing affect repeat contacts at matched projected area? | `figures/Figure_3/`, `S22_surface/` and `additional/Analysis_records/S10_surface/` |
+| S11 | How do hydrogen, DNA shape and contact distances change momentum transfer? | Tables S21–S23 and the coordinate and replicate files indexed for these tables |
+
+In the IMoS records, select `equal12` for Table 5 or `prior24_12` for Table S14.
+In both comparisons the accuracy interval uses 20 runs per program and 32
+reference estimates. The ten-run screens in Table S12 hold the reference mean
+fixed. The separate five-run timings in Table S13 are the source of Figure 7.
+
 ## Timing scopes
 
 * **Tracing** is the recorded trace-call interval, including call-level checks,
