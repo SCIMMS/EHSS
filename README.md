@@ -8,8 +8,16 @@ The code follows successive reflections to measure how much forward momentum
 the helium atom loses. The calculations compare surfaces with nearly equal
 projected area and test the numerical cost of evaluating the cross section.
 
-**[Download the revised data and Supporting Information](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v6/EHSS_R1_Data_20261218_v6.zip)**
-([release notes](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v6), [checksum](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v6/EHSS_R1_Data_20261218_v6.zip.sha256)).
+**[Download the revised data and Supporting Information](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/EHSS_R1_Data_20261218_v7.zip)**
+([release notes](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v7), [checksum](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/EHSS_R1_Data_20261218_v7.zip.sha256)).
+[Supporting Information (PDF)](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/SI_R1.pdf) · [Cavity data and scripts (ZIP)](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/EHSS_Cavity_Data.zip) · [Checksums for all downloads](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/SHA256SUMS.txt)
+
+The full archive includes the SI and the contents of the cavity ZIP.
+For Figure S4, start with `cavity/README.md`. Six openings at fixed internal
+surface area separate the probability of a long path after entry from its
+contribution to the cross section. The same directory contains the 1RYP
+records for Section S7. The TG4T comparison is now Figure S5.
+
 The [result index](data/revision/result_index.csv) uses the twelve sections of
 the revised SI. File paths in the index are relative to the extracted data
 folder. The original benchmark remains available at

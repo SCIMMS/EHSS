@@ -1,16 +1,28 @@
 {
-  "release": "https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v6",
-  "tag": "r1-data-20261218-v6",
-  "archive": "EHSS_R1_Data_20261218_v6.zip",
-  "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v6/EHSS_R1_Data_20261218_v6.zip",
-  "bytes": 124497067,
-  "sha256": "ace5e629ddc9480e9984888d2b2b762688d9c66ac738cbafda3ac88d0fd0c0d3",
+  "release": "https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v7",
+  "tag": "r1-data-20261218-v7",
+  "archive": "EHSS_R1_Data_20261218_v7.zip",
+  "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/EHSS_R1_Data_20261218_v7.zip",
+  "bytes": 148376409,
+  "sha256": "323d99d2fefb010c9ce9af2ca1a6031dde9ba942b9f12be018c8a7580d5b4449",
   "si_path": "SI_R1.pdf",
-  "si_sha256": "0b83281218d9042900d8738df0c25519e5ea63ef9e58e0ef62c0d612b4661543",
+  "si_sha256": "c219063f85b84c3cf058e7f0809d259308b83a3c68d66ae3ddd0ebcc68d8085d",
   "benchmark_commit": "f007126b7468cdf4632222193e0bc61368143f10",
   "index_paths_relative_to": "extracted archive root",
   "sections": 12,
   "tables": 23,
-  "figures": 4,
-  "analysis_index": "additional/analysis_index.csv"
+  "figures": 5,
+  "analysis_index": "additional/analysis_index.csv",
+  "si_download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/SI_R1.pdf",
+  "archive_checksums": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/SHA256SUMS.txt",
+  "index_entries": 43,
+  "cavity": {
+    "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/EHSS_Cavity_Data.zip",
+    "archive": "EHSS_Cavity_Data.zip",
+    "folder": "cavity/",
+    "sha256": "dce54696033538f1d816f2ee0096a266e4537e5b869dff6d2c322d7d085725ac",
+    "section": "S7",
+    "figure": "S4",
+    "trajectories": 622592
+  }
 }
