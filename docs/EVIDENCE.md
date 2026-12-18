@@ -15,7 +15,7 @@ provide convenient numerical views. The archives retain the raw numerical
 evidence rather than only these summaries. Submitted figure images, captions,
 manuscripts, and document-generation scripts are not part of this repository.
 
-## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261218-v7)
+## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261219-v8)
 
 The [result index](../data/revision/result_index.csv) uses paths relative to
 the extracted archive. Its benchmark index pins the original inputs and code
@@ -25,19 +25,34 @@ to [version 0.2.0](https://github.com/SCIMMS/EHSS/tree/f007126b7468cdf4632222193
 | --- | --- | --- |
 | S4 | What changes when IMoS removes interior atoms? | `S5/results/` and `S5/README.md` |
 | S5 | How much time is spent starting each process? | `additional/Analysis_records/S05_batch/` |
+| S6, Table S7 | How close was the CCS to the independent reference at stopping? | `tables/Table_S7.csv` and the two Table S7 entries in `result_index.csv` |
 | S7 | How much do long paths contribute? | `additional/Analysis_records/S07_reflections/` |
 | S7, Figure S4 | How does the size of the opening affect long paths? | `cavity/Figure_S4.csv`, `cavity/figure.py` and `cavity/trace_cavity.py` |
 | S7, 1RYP | Which long paths crossed the central void? | `cavity/1RYP_paths.csv` and `cavity/1RYP_replay.csv` |
 | S8–S9 | How accurate and fast are the large-assembly calculations? | `additional/Analysis_records/S09_IMoS/`, `records/imos/` and Tables S10–S14 |
 | S9 | What changes when the two implementations use the same incident rays? | `additional/Analysis_records/S09_5TGM/` and Table S15 |
-| S10 | How does smoothing affect repeat contacts at matched projected area? | `figures/Figure_3/`, `S22_surface/` and `additional/Analysis_records/S10_surface/` |
+| S10 | How does smoothing affect repeat contacts at nearly constant mean projected area? | `figures/Figure_3/`, `S22_surface/` and `additional/Analysis_records/S10_surface/` |
 | S11 | How do hydrogen, DNA shape and contact distances change momentum transfer? | Tables S21–S23, Figure S5 and the associated inputs and replicates |
 
-[Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/SI_R1.pdf#page=17) describes two geometric bounds.
-[Figure S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/SI_R1.pdf#page=18) follows 622,592 trajectories across six openings.
-The [separate ZIP](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261218-v7/EHSS_Cavity_Data.zip) contains the same files as `cavity/`
-in the complete archive. The 1RYP calculation uses the central sphere as a
-marker of visits to the interior. It does not estimate a molecular aperture.
+[Table S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261219-v8/SI_R1.pdf#page=15) separates accuracy at stopping
+from the fraction of intervals containing a reference value. All 56 molecular
+estimates were within 0.5% of their independent reference means. The intervals
+contained the corresponding means in 55 trials. The isolated sphere is a
+separate control.
+
+[Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261219-v8/SI_R1.pdf#page=18) distinguishes mean projected area from
+the sum of individual surface projections averaged over directions. Projected
+patches can overlap on a nonconvex surface. The latter sum counts each patch,
+which gives the surface term in the bound on long paths.
+[Figure S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261219-v8/SI_R1.pdf#page=19) follows 622,592 trajectories across six openings.
+The [separate ZIP](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261219-v8/EHSS_Cavity_Data.zip) contains the same files as `cavity/`
+in the complete archive.
+
+For 1RYP, the 273 paths with more than 1,024 reflections account for 17.22%
+of all contacts. Contacts beyond the first 1,024 on each of these paths
+account for 9.08% of all contacts. The paths contribute 0.01862% of the CCS.
+The central sphere identifies visits to the interior without assigning an
+opening area to the molecule.
 
 In the IMoS records, select `equal12` for Table 5 or `prior24_12` for Table S14.
 In both comparisons the accuracy interval uses 20 runs per program and 32
@@ -77,7 +92,7 @@ endpoint is at most 2% and the maximum job-level pooled sampled-tail bound is at
 most 0.2%. These are pointwise finite-workload decisions, not guarantees for new
 structures or experimental gas-phase CCS.
 
-The 1CLL/1W0O outcomes at the lowest panel budget concern the RMSE criterion;
-1RYP concerns the residual collision-cap contribution. These mechanisms should
-not be conflated. Structural predictors beyond atom count remain possible;
-this dataset does not isolate a universal predictive relation.
+At 3,072 incident rays and a limit of 256 reflections, the relative RMSE
+intervals crossed 2% for 1CLL and 1W0O. Both outcomes were uncertain.
+For 1RYP the bound on the missing CCS exceeded 0.2%. These results refer to
+the fixed-count test in Table S6.
