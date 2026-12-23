@@ -15,7 +15,13 @@ provide convenient numerical views. The archives retain the raw numerical
 evidence rather than only these summaries. Submitted figure images, captions,
 manuscripts, and document-generation scripts are not part of this repository.
 
-## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261222-v9)
+## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261223-v10)
+
+The revised manuscript separates the surface and opening bounds (Section 4.5)
+from the checks on a finite sample (Section 4.6). Section 4.7 applies
+the accuracy checks to five large assemblies. In Figure 2b, “Flattening”
+refers to the change in the cross section of the six-helix DNA bundle as
+its end view changes from nearly circular to flattened.
 
 The [result index](../data/revision/result_index.csv) uses paths relative to
 the extracted archive. Its benchmark index pins the original inputs and code
@@ -35,32 +41,36 @@ to [version 0.2.0](https://github.com/SCIMMS/EHSS/tree/f007126b7468cdf4632222193
 | S10 | How does smoothing affect repeat contacts at nearly constant mean projected area? | `figures/Figure_3/`, `S22_surface/` and `additional/Analysis_records/S10_surface/` |
 | S11 | How do hydrogen, DNA shape and contact distances change momentum transfer? | Tables S21–S23, Figure S5 and the associated inputs and replicates |
 
-[Section S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=9) gives the selected counts in Table 3.
+[Section S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=9) gives the selected counts in Table 3.
 At the two relative RMSE targets, IMoS used 16–32 times as many rays as our
 code. The time ratios in Table 3 include the cost of starting each program.
 
-[Section S10](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=29) describes the nearest-face search in
+[Section S10](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=29) describes the nearest-face search in
 `S22_surface/source/run_surface_comparison.py`. In Table S19, Δf describes
 the change in the fraction of hits reaching a second contact and Δb describes
 the change in mean additional transfer on those paths. Their contributions
 to the change in L/PA are recorded as `frequency_term_pp` and `angle_term_pp`
 in `S22_surface/subsequent_decomposition.csv`.
 
-[Table S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=15) separates accuracy at stopping
+[Table S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=15) separates accuracy at stopping
 from the fraction of intervals containing a reference value. All 56 molecular
 estimates were within 0.5% of their independent reference means. The intervals
 contained the corresponding means in 55 trials. The isolated sphere is a
 separate control.
 
-[Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=18) distinguishes mean projected area from
+[Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=18) distinguishes mean projected area from
 the sum of individual surface projections averaged over directions. Projected
 patches can overlap on a nonconvex surface. The latter sum counts each patch,
-which gives the surface term in the bound on long paths.
-[Figure S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=19) follows 622,592 trajectories across six openings.
-The [separate ZIP](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/EHSS_Cavity_Data.zip) contains the same files as `cavity/`
+which gives the surface term in the bound on long paths. Equation 8 uses
+the first three contacts as an example. Each set of contacts carries the
+same weight, and a point and incoming direction identify a unique contact
+order. Equation 5 uses the area weights of unresolved rays to check a
+particular sample.
+[Figure S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=19) follows 622,592 trajectories across six openings.
+The [separate ZIP](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_Cavity_Data.zip) contains the same files as `cavity/`
 in the complete archive.
 
-For the 360 runs in [Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=17), the largest
+For the 360 runs in [Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=17), the largest
 actual omission under the adaptive limit was 0.03873% of the completed CCS.
 Use rows where `cap` equals `actual_stop` in `production_fixed_caps.csv`.
 In the separate 1RYP test, tracing the eight Table S16 samples with a limit

@@ -8,15 +8,19 @@ The code follows successive reflections to measure how much forward momentum
 the helium atom loses. The calculations compare surfaces with nearly equal
 projected area and test the numerical cost of evaluating the cross section.
 
-**[Download the revised data and Supporting Information](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/EHSS_R1_Data_20261222_v9.zip)**
-([release notes](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261222-v9), [checksum](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/EHSS_R1_Data_20261222_v9.zip.sha256)).
-[Supporting Information (PDF)](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf) · [Cavity data and scripts (ZIP)](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/EHSS_Cavity_Data.zip) · [Checksums for all downloads](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SHA256SUMS.txt)
+**[Download the revised data and Supporting Information](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_R1_Data_20261223_v10.zip)**
+([release notes](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261223-v10), [checksum](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_R1_Data_20261223_v10.zip.sha256)).
+[Supporting Information (PDF)](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf) · [Cavity data and scripts (ZIP)](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_Cavity_Data.zip) · [Checksums for all downloads](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SHA256SUMS.txt)
 
-The archive includes the SI, the cavity files and the verification script.
-[Section S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=9) lists the incident-ray counts for the two
-programs in Table 3. [Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=17) compares fixed
+Data release 10 includes the revised SI (v32), the cavity data and the verification script.
+[SI S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=18) explains the physical bounds in Section 4.5.
+[SI S6](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=14) gives the stopping criteria used in Section 4.6.
+[SI S8–S9](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=21) support the comparisons in Section 4.7.
+
+[Section S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=9) lists the incident-ray counts for the two
+programs in Table 3. [Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=17) compares fixed
 and adaptive reflection limits and follows the unresolved 1RYP paths to escape.
-[Section S10](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261222-v9/SI_R1.pdf#page=29) describes how a bounding volume hierarchy
+[Section S10](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=29) describes how a bounding volume hierarchy
 finds the nearest triangular face on each surface before and after smoothing.
 See the [guide to the evidence](docs/EVIDENCE.md) for the underlying records.
 
