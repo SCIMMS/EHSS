@@ -1,23 +1,23 @@
 {
-  "release": "https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261223-v10",
-  "tag": "r1-data-20261223-v10",
-  "archive": "EHSS_R1_Data_20261223_v10.zip",
-  "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_R1_Data_20261223_v10.zip",
-  "bytes": 148407327,
-  "sha256": "3d3fc4648e830c40bac44b2c36a4c96127b65fcaca67d1984df558fbb0925ea3",
+  "release": "https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261223-v11",
+  "tag": "r1-data-20261223-v11",
+  "archive": "EHSS_R1_Data_20261223_v11.zip",
+  "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/EHSS_R1_Data_20261223_v11.zip",
+  "bytes": 148408968,
+  "sha256": "05fd28bc0e227b80b366cdb7f7148176d05c85098c96a651dd0f1e5c5068487f",
   "si_path": "SI_R1.pdf",
-  "si_sha256": "548b938a8826ad960d18e1b20266792a6fdb29efe214c0fb0bef75bd72b13be6",
+  "si_sha256": "8dfd91c5d6048f28f8c790b1277d8bf9fc3daa47b9680389e6e7b5ba00e73443",
   "benchmark_commit": "f007126b7468cdf4632222193e0bc61368143f10",
   "index_paths_relative_to": "extracted archive root",
   "sections": 12,
   "tables": 23,
   "figures": 5,
   "analysis_index": "additional/analysis_index.csv",
-  "si_download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf",
-  "archive_checksums": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SHA256SUMS.txt",
+  "si_download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf",
+  "archive_checksums": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SHA256SUMS.txt",
   "index_entries": 43,
   "cavity": {
-    "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_Cavity_Data.zip",
+    "download": "https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/EHSS_Cavity_Data.zip",
     "archive": "EHSS_Cavity_Data.zip",
     "folder": "cavity/",
     "sha256": "dce54696033538f1d816f2ee0096a266e4537e5b869dff6d2c322d7d085725ac",
@@ -25,5 +25,5 @@
     "figure": "S4",
     "trajectories": 622592
   },
-  "manuscript_revision": "v32"
+  "manuscript_revision": "v33"
 }

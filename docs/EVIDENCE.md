@@ -15,7 +15,7 @@ provide convenient numerical views. The archives retain the raw numerical
 evidence rather than only these summaries. Submitted figure images, captions,
 manuscripts, and document-generation scripts are not part of this repository.
 
-## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261223-v10)
+## Additional evidence in the [revised data archive](https://github.com/SCIMMS/EHSS/releases/tag/r1-data-20261223-v11)
 
 The revised manuscript separates the surface and opening bounds (Section 4.5)
 from the checks on a finite sample (Section 4.6). Section 4.7 applies
@@ -41,24 +41,24 @@ to [version 0.2.0](https://github.com/SCIMMS/EHSS/tree/f007126b7468cdf4632222193
 | S10 | How does smoothing affect repeat contacts at nearly constant mean projected area? | `figures/Figure_3/`, `S22_surface/` and `additional/Analysis_records/S10_surface/` |
 | S11 | How do hydrogen, DNA shape and contact distances change momentum transfer? | Tables S21–S23, Figure S5 and the associated inputs and replicates |
 
-[Section S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=9) gives the selected counts in Table 3.
+[Section S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf#page=9) gives the selected counts in Table 3.
 At the two relative RMSE targets, IMoS used 16–32 times as many rays as our
 code. The time ratios in Table 3 include the cost of starting each program.
 
-[Section S10](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=29) describes the nearest-face search in
+[Section S10](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf#page=29) describes the nearest-face search in
 `S22_surface/source/run_surface_comparison.py`. In Table S19, Δf describes
 the change in the fraction of hits reaching a second contact and Δb describes
 the change in mean additional transfer on those paths. Their contributions
 to the change in L/PA are recorded as `frequency_term_pp` and `angle_term_pp`
 in `S22_surface/subsequent_decomposition.csv`.
 
-[Table S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=15) separates accuracy at stopping
+[Table S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf#page=15) separates accuracy at stopping
 from the fraction of intervals containing a reference value. All 56 molecular
 estimates were within 0.5% of their independent reference means. The intervals
 contained the corresponding means in 55 trials. The isolated sphere is a
 separate control.
 
-[Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=18) distinguishes mean projected area from
+[Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf#page=18) distinguishes mean projected area from
 the sum of individual surface projections averaged over directions. Projected
 patches can overlap on a nonconvex surface. The latter sum counts each patch,
 which gives the surface term in the bound on long paths. Equation 8 uses
@@ -66,11 +66,11 @@ the first three contacts as an example. Each set of contacts carries the
 same weight, and a point and incoming direction identify a unique contact
 order. Equation 5 uses the area weights of unresolved rays to check a
 particular sample.
-[Figure S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=19) follows 622,592 trajectories across six openings.
-The [separate ZIP](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/EHSS_Cavity_Data.zip) contains the same files as `cavity/`
+[Figure S4](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf#page=19) follows 622,592 trajectories across six openings.
+The [separate ZIP](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/EHSS_Cavity_Data.zip) contains the same files as `cavity/`
 in the complete archive.
 
-For the 360 runs in [Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v10/SI_R1.pdf#page=17), the largest
+For the 360 runs in [Section S7](https://github.com/SCIMMS/EHSS/releases/download/r1-data-20261223-v11/SI_R1.pdf#page=17), the largest
 actual omission under the adaptive limit was 0.03873% of the completed CCS.
 Use rows where `cap` equals `actual_stop` in `production_fixed_caps.csv`.
 In the separate 1RYP test, tracing the eight Table S16 samples with a limit
@@ -96,7 +96,32 @@ fixed. The separate five-run timings in Table S13 are the source of Figure 7.
 * **Complete process** is measured from process launch to natural exit, including
   imports, initialization/warmup, input handling, computation, and output.
 
-All reported external IMoS ratios compare complete-process times on the same
+For Table 3, each of 20,000 resamples draws ten timing blocks with
+replacement and keeps both programs together in each block (SI S5).
+The 2.5th and 97.5th percentiles of the ratios of median total times
+give the reported interval.
+
+The separate comparison of 1RYP and 1BMF uses IMoS internal times only.
+In the extracted data release, run the following command with a local copy
+of the [original benchmark archive](https://github.com/SCIMMS/EHSS/blob/f007126b7468cdf4632222193e0bc61368143f10/data/evidence/benchmark_records.zip).
+
+```sh
+python -B verify_release.py verification.json --benchmark /path/to/benchmark_records.zip
+```
+
+| Calibration round | Incident rays | 1BMF (s) | 1RYP (s) | 1RYP / 1BMF |
+| --- | ---: | ---: | ---: | ---: |
+| D | 24,576 | 22.63 | 46.66 | 2.06 |
+| E | 98,304 | 90.41 | 188.27 | 2.08 |
+| F | 393,216 | 356.26 | 731.19 | 2.05 |
+
+Each cell reports the median of eight runs with `Simplify = 0`. Ratios
+use unrounded medians. The atom-count ratio was 2.19. Both size and shape
+varied between structures. In the independent test, the 95% interval for
+the relative RMSE of IMoS on 1BMF spanned 2% (Table S4), so Figure 6
+excludes 1BMF.
+
+The speed comparisons between programs use complete-process times on the same
 computer. Vendor internal timers have different endpoints and are not divided
 by our internal times to claim a speedup. The additional-panel internal timing
 summary uses accuracy runs, whereas its process summary uses separate paired
